@@ -4,7 +4,7 @@ export const siteConfig = {
   shortName: "Gabriel Nathanael",
   description:
     "Full-stack developer specializing in Next.js, React, Laravel, and TypeScript. Building scalable web applications with clean code and modern technologies.",
-  url: "https://gabrielnathanael.site",
+  url: "https://gabrielnathanael.com",
   ogImage: "/images/avatarful.webp",
   keywords: [
     "Gabriel Nathanael Purba",
@@ -26,7 +26,7 @@ export const siteConfig = {
   author: {
     name: "Gabriel Nathanael Purba",
     email: "gabrielnathanael81@gmail.com",
-    url: "https://gabrielnathanael.site",
+    url: "https://gabrielnathanael.com",
   },
   creator: "Gabriel Nathanael Purba",
   publisher: "Gabriel Nathanael Purba",

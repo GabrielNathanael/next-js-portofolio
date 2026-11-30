@@ -24,7 +24,7 @@ import {
 import { Project, Certificate, Experience } from "@/lib/contentful/types";
 import { techStack } from "@/lib/data/techstack";
 
-const SITE_URL = "https://gabrielnathanael.site";
+const SITE_URL = "https://gabrielnathanael.com";
 
 interface TerminalLine {
   id: string;
